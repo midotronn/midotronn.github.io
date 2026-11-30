@@ -5,6 +5,3 @@ main:
   - title: Academic Service
     id: teaching
     url: /teaching/
-  - title: CV
-    id: experience
-    url: /cv/
